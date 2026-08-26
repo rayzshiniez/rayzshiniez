@@ -6,7 +6,7 @@
 
 <p align="center"> heres who i dislike </p>
 
-<p align="center"> <img src=https://i.pinimg.com/736x/51/4d/af/514daf5a7d6939d87b7382593ce01b74.jpg> </p>
+<p align="center"> <img src=https://i.pinimg.com/736x/7e/1f/52/7e1f526e96bdd2cfcac6e972293106ac.jpg> </p>
 
 <p align="center"> more of about me is in my strawpage and carrd
 <!--
