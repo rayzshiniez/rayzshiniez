@@ -1,5 +1,14 @@
 <p align="center"> hi guys its me marta </p>
 
+<p align="center"> heres who i like </p>
+
+<p align="center">  <img src=https://i.pinimg.com/736x/09/d2/39/09d239d71d31dda5b8f42805e368ca9b.jpg> </p>
+
+<p align="center"> heres who i dislike </p>
+
+<p align="center"> <img src=https://i.pinimg.com/736x/51/4d/af/514daf5a7d6939d87b7382593ce01b74.jpg> </p>
+
+<p align="center"> more of about me is in my strawpage and carrd
 <!--
 **rayzshiniez/rayzshiniez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
