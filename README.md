@@ -10,6 +10,4 @@
 
 <p align="center"> more of about me is in my strawpage and carrd
 
-<p align="center">
-<p align="center"> meri krismasu
-<p align="center"> https://decomytree.com/home?hashedId=vA0D2OEgA6WI
+<p align="center"> meri krismasu https://decomytree.com/home?hashedId=vA0D2OEgA6WI
